@@ -28,42 +28,50 @@ Learned how Azure Monitor tracks account activity and how Activity Logs can be e
 <img width="975" height="404" alt="image" src="https://github.com/user-attachments/assets/669ea6a5-3bdb-40e7-9fb9-ba63945816d0" />
 * Explore event information related to resource changes, policy updates and account activity. 
     
-* Export activity logs add diagnostic settings and select everything on the list. And then name the diagnostic setting. It will display similar to below. 
+* Export activity logs add diagnostic settings and select everything on the list.
+
 
 3. Configure Diagnostic Settings
-* Navigated to the Diagnostic Settings section within Activity Logs.
+*  Navigated to the Diagnostic Settings section within Activity Logs.
 
-* Selected the available log categories for export.
 
 * Created and named a diagnostic setting to configure Activity Log exports.
   <img width="975" height="95" alt="image" src="https://github.com/user-attachments/assets/215094e3-c3a8-423a-8530-efbbd2db76d7" />
   
 
-4. Explored Log Export Configuration
-   * Reviewed the available options for exporting Azure Activity Logs.
-   * Examined how diagnostic settings support the collection and organization of monitoring data.
-  <img width="975" height="256" alt="image" src="https://github.com/user-attachments/assets/648084aa-6460-456c-8218-7d25bb4b1142" />
   
-     5. Navigated to the Queries Hub
-        * Opened the Queries Hub within Azure Monitor.
-          <img width="975" height="256" alt="image" src="https://github.com/user-attachments/assets/648084aa-6460-456c-8218-7d25bb4b1142" />
-          
-        * Explored available queries for analyzing Azure Activity Logs.
-        * Ran an Activity Log query to review logged events and understand how activity data can be investigated. 
-<img width="975" height="95" alt="image" src="https://github.com/user-attachments/assets/215094e3-c3a8-423a-8530-efbbd2db76d7" />
+ 4.  Navigated to the Queries Hub
+*  Opened the Queries Hub within Azure Monitor.
+*  Explored available queries for analyzing Azure Activity Logs.
+*   Ran an Activity Log query to review logged events and understand how activity data can be investigated. 
 
-3. Run azure activity query
-Then go to the queries hub and run
+
+5. Run azure activity query
+* Go to the queries hub and run
  <img width="975" height="420" alt="image" src="https://github.com/user-attachments/assets/d12d08e6-7f14-4650-880f-a0f1bd84d848" />
 
- This is the query hub, input the query.
+* This is the query hub, input the query.
  <img width="975" height="243" alt="image" src="https://github.com/user-attachments/assets/f5370640-85cb-4fc8-bf82-991972992cc9" />
 
- The results will appear at the bottom half of the page. 
+*  The results will appear at the bottom half of the page. 
  <img width="975" height="420" alt="image" src="https://github.com/user-attachments/assets/d12d08e6-7f14-4650-880f-a0f1bd84d848" />
 
 
+What I Learned
 
+- How Azure Monitor provides visibility into administrative activity and resource changes.
+
+- How Activity Logs capture events that can support security monitoring and auditing.
+
+- How Diagnostic Settings configure the export of selected log categories.
+
+- How queries can be used to review and investigate activity within an Azure environment.
+
+- Why centralized logging and monitoring are important for identifying unusual activity and supporting security investigations.
+
+Key Takeaway
+
+This lab strengthened my understanding of Azure's logging and monitoring capabilities. I gained practical exposure to reviewing Activity Logs, configuring Diagnostic Settings, and exploring queries to improve visibility into administrative actions and security-related events.
  
  
 
